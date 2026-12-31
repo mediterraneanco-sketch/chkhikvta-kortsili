@@ -146,12 +146,20 @@
       color: var(--muted);
       font-size: 1.05rem;
     }
-    .hero-art {
+    .hero-media {
       width: 100%;
       max-width: 560px;
-      height: auto;
-      margin: 0.5rem auto 1.25rem;
+      margin: 0.5rem auto 1.35rem;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .hero-media img {
       display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
     }
     .toolbar {
       max-width: 860px;
@@ -252,6 +260,20 @@
       max-width: 860px;
       margin: 0 auto;
     }
+    .footer-media {
+      max-width: 520px;
+      margin: 0 auto 1.25rem;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .footer-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
     .footer-title {
       font-weight: 700;
       font-size: 1.15rem;
@@ -351,12 +373,9 @@
     <div class="eyebrow" data-i18n="eyebrow">ვაჟა-ფშაველა · სამენოვანი გამოცემა</div>
     <h1 data-i18n="heroTitle">ჩხიკვთა ქორწილი</h1>
     <p class="subtitle" data-i18n="heroRetelling">ვაჟა-ფშაველას ნაწარმოების თანამედროვე ლიტერატურული გადმოცემა — ვახტანგ იმერლიშვილი</p>
-    <svg class="hero-art" viewBox="0 0 560 120" role="img" aria-label="Forest and birds emblem">
-      <path d="M0 105 Q140 60 280 95 T560 75 L560 120 L0 120 Z" fill="#e6eee9" />
-      <path d="M35 105 L55 48 L75 105 Z M95 105 L120 34 L145 105 Z M420 105 L445 40 L470 105 Z M485 105 L508 55 L531 105 Z" fill="#2d5a43" opacity="0.18" />
-      <path d="M210 62 Q245 36 280 62 Q315 36 350 62" fill="none" stroke="#2d5a43" stroke-width="2.5" stroke-linecap="round" />
-      <circle cx="280" cy="48" r="4" fill="#9a7432" />
-    </svg>
+    <figure class="hero-media">
+      <img id="hero-img" src="file_00000000d96c91fa83508516cd941e6c.png" alt="ჩხიკვთა ქორწილი — ემბლემა" loading="eager" />
+    </figure>
     <p class="subtitle" data-i18n="heroIntro">ტყის სიღრმეში გამართული მხიარული და ღრმა სიმბოლიკით სავსე ქორწილი, სადაც ფრინველთა ხმებში თავისუფლება, ღირსება, სიყვარული და ბუნების ძალა იკვეთება.</p>
   </section>
 
@@ -409,6 +428,9 @@
 
   <footer>
     <div class="footer-inner">
+      <figure class="footer-media">
+        <img id="footer-img" src="file_00000000ad0892119afede85da121953.png" alt="The Wedding of the Jays — ილუსტრაცია" loading="lazy" />
+      </figure>
       <div class="footer-title" data-i18n="footerTitle">The Wedding of the Jays</div>
       <div class="footer-sub" data-i18n="footerSub">Georgian Literature in Four Languages</div>
       <div class="footer-sub" data-i18n="footerNote">ჩხიკვთა ქორწილი · ვაჟა-ფშაველა · თანამედროვე ლიტერატურული გადმოცემა — ვახტანგ იმერლიშვილი.</div>
@@ -422,6 +444,8 @@
 
   <script>
     const CHAPTER_MEDIA = {
+      hero: "file_00000000d96c91fa83508516cd941e6c.png",
+      footer: "file_00000000ad0892119afede85da121953.png",
       ch1: "file_0000000031f091faa1e19fe3bba88978.png",
       ch2: "file_000000003b8491fa8a4e650caad87d55.png",
       ch3: "file_000000009b4091fa89c17207cd486f5e.png"
@@ -448,6 +472,8 @@
         footerSub: "Georgian Literature in Three Languages",
         footerNote: "ჩხიკვთა ქორწილი · ვაჟა-ფშაველა · თანამედროვე ლიტერატურული გადმოცემა — ვახტანგ იმერლიშვილი.",
         chargaliCta: "Chargali Legacy — ბლოგი",
+        heroAlt: "ჩხიკვთა ქორწილი — ემბლემა",
+        footerAlt: "The Wedding of the Jays — ილუსტრაცია",
         ch1Alt: "თავი I — დიდი ქორწილი ტყეში (ილუსტრაცია)",
         ch2Alt: "თავი II — წრუწუნა და ბულბულის სიმღერა (ილუსტრაცია)",
         ch3Alt: "თავი III — არწივის ნადიმი და ქორწილის დასასრული (ილუსტრაცია)",
@@ -617,6 +643,8 @@
         footerSub: "Georgian Literature in Three Languages",
         footerNote: "Modern literary retelling by Vakhtang Imerlishvili.",
         chargaliCta: "Chargali Legacy — Blog",
+        heroAlt: "The Wedding of the Jays — emblem",
+        footerAlt: "The Wedding of the Jays — illustration",
         ch1Alt: "Chapter I — A Great Wedding in the Forest (illustration)",
         ch2Alt: "Chapter II — The Little Mouse and the Nightingale's Song (illustration)",
         ch3Alt: "Chapter III — The Eagle's Feast and the End of the Wedding (illustration)",
@@ -789,6 +817,8 @@
         footerSub: "Georgian Literature in Three Languages",
         footerNote: "إعادة صياغة أدبية معاصرة — فاختانغ إيميرليشفيلي.",
         chargaliCta: "Chargali Legacy — المدونة",
+        heroAlt: "عرس طيور القيق — شعار",
+        footerAlt: "The Wedding of the Jays — صورة توضيحية",
         ch1Alt: "الفصل الأول — عرس كبير في الغابة (صورة توضيحية)",
         ch2Alt: "الفصل الثاني — الفأر الصغير وأغنية العندليب (صورة توضيحية)",
         ch3Alt: "الفصل الثالث — وليمة النسر ونهاية العرس (صورة توضيحية)",
@@ -991,6 +1021,8 @@
         footerSub: "Fasihi ya Kijojia katika Lugha Nne",
         footerNote: "Usimulizi wa kisasa wa kifasihi: Vakhtang Imerlishvili.",
         chargaliCta: "Chargali Legacy — Blogu",
+        heroAlt: "Harusi ya Ndege Chokoraa — nembo",
+        footerAlt: "The Wedding of the Jays — picha",
         ch1Alt: "Sura ya Kwanza — Harusi Kubwa Msituni (picha)",
         ch2Alt: "Sura ya Pili — Panya Mdogo na Wimbo wa Bundi Usiku (picha)",
         ch3Alt: "Sura ya Tatu — Karamu ya Tai na Mwisho wa Harusi (picha)",
@@ -1172,12 +1204,20 @@
       document.getElementById("ch3-title").textContent = data.ch3Title;
       document.getElementById("credits-title").textContent = data.creditsTitle;
 
+      const heroImg = document.getElementById("hero-img");
+      const footerImg = document.getElementById("footer-img");
       const ch1Img = document.getElementById("ch1-img");
       const ch2Img = document.getElementById("ch2-img");
       const ch3Img = document.getElementById("ch3-img");
+
+      heroImg.src = CHAPTER_MEDIA.hero;
+      footerImg.src = CHAPTER_MEDIA.footer;
       ch1Img.src = CHAPTER_MEDIA.ch1;
       ch2Img.src = CHAPTER_MEDIA.ch2;
       ch3Img.src = CHAPTER_MEDIA.ch3;
+
+      heroImg.alt = data.heroAlt;
+      footerImg.alt = data.footerAlt;
       ch1Img.alt = data.ch1Alt;
       ch2Img.alt = data.ch2Alt;
       ch3Img.alt = data.ch3Alt;

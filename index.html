@@ -213,6 +213,19 @@
       border-bottom: 1px solid var(--border);
       padding-bottom: 0.6rem;
     }
+    .chapter-media {
+      margin: 0 0 1.4rem;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .chapter-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
     section.chapter p {
       margin: 0 0 1.15rem;
       text-align: justify;
@@ -366,16 +379,25 @@
   <main>
     <section class="chapter" id="ch1">
       <h2 id="ch1-title">თავი I — დიდი ქორწილი ტყეში</h2>
+      <figure class="chapter-media">
+        <img id="ch1-img" src="file_0000000031f091faa1e19fe3bba88978.png" alt="თავი I — ილუსტრაცია" loading="lazy" />
+      </figure>
       <div id="ch1-body"></div>
     </section>
 
     <section class="chapter" id="ch2">
       <h2 id="ch2-title">თავი II — წრუწუნა და ბულბულის სიმღერა</h2>
+      <figure class="chapter-media">
+        <img id="ch2-img" src="file_000000003b8491fa8a4e650caad87d55.png" alt="თავი II — ილუსტრაცია" loading="lazy" />
+      </figure>
       <div id="ch2-body"></div>
     </section>
 
     <section class="chapter" id="ch3">
       <h2 id="ch3-title">თავი III — არწივის ნადიმი და ქორწილის დასასრული</h2>
+      <figure class="chapter-media">
+        <img id="ch3-img" src="file_000000009b4091fa89c17207cd486f5e.png" alt="თავი III — ილუსტრაცია" loading="lazy" />
+      </figure>
       <div id="ch3-body"></div>
     </section>
 
@@ -399,6 +421,12 @@
   <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
   <script>
+    const CHAPTER_MEDIA = {
+      ch1: "file_0000000031f091faa1e19fe3bba88978.png",
+      ch2: "file_000000003b8491fa8a4e650caad87d55.png",
+      ch3: "file_000000009b4091fa89c17207cd486f5e.png"
+    };
+
     const CONTENT = {
       ka: {
         lang: "ka",
@@ -420,6 +448,9 @@
         footerSub: "Georgian Literature in Three Languages",
         footerNote: "ჩხიკვთა ქორწილი · ვაჟა-ფშაველა · თანამედროვე ლიტერატურული გადმოცემა — ვახტანგ იმერლიშვილი.",
         chargaliCta: "Chargali Legacy — ბლოგი",
+        ch1Alt: "თავი I — დიდი ქორწილი ტყეში (ილუსტრაცია)",
+        ch2Alt: "თავი II — წრუწუნა და ბულბულის სიმღერა (ილუსტრაცია)",
+        ch3Alt: "თავი III — არწივის ნადიმი და ქორწილის დასასრული (ილუსტრაცია)",
         ch1Title: "თავი I — დიდი ქორწილი ტყეში",
         ch1: [
           "ეს ამბავი დიდ, შავ და დაბურულ ტყეში მოხდა, სოფლებსა და ქალაქებს ძალიან შორს.",
@@ -586,6 +617,9 @@
         footerSub: "Georgian Literature in Three Languages",
         footerNote: "Modern literary retelling by Vakhtang Imerlishvili.",
         chargaliCta: "Chargali Legacy — Blog",
+        ch1Alt: "Chapter I — A Great Wedding in the Forest (illustration)",
+        ch2Alt: "Chapter II — The Little Mouse and the Nightingale's Song (illustration)",
+        ch3Alt: "Chapter III — The Eagle's Feast and the End of the Wedding (illustration)",
         ch1Title: "Chapter I — A Great Wedding in the Forest",
         ch1: [
           "This story took place in a vast, dark and dense forest, far away from villages and towns.",
@@ -755,6 +789,9 @@
         footerSub: "Georgian Literature in Three Languages",
         footerNote: "إعادة صياغة أدبية معاصرة — فاختانغ إيميرليشفيلي.",
         chargaliCta: "Chargali Legacy — المدونة",
+        ch1Alt: "الفصل الأول — عرس كبير في الغابة (صورة توضيحية)",
+        ch2Alt: "الفصل الثاني — الفأر الصغير وأغنية العندليب (صورة توضيحية)",
+        ch3Alt: "الفصل الثالث — وليمة النسر ونهاية العرس (صورة توضيحية)",
         ch1Title: "الفصل الأول — عرس كبير في الغابة",
         ch1: [
           "وقعت هذه الحكاية في غابة واسعة كثيفة الأشجار، بعيدة عن القرى والمدن.",
@@ -954,6 +991,9 @@
         footerSub: "Fasihi ya Kijojia katika Lugha Nne",
         footerNote: "Usimulizi wa kisasa wa kifasihi: Vakhtang Imerlishvili.",
         chargaliCta: "Chargali Legacy — Blogu",
+        ch1Alt: "Sura ya Kwanza — Harusi Kubwa Msituni (picha)",
+        ch2Alt: "Sura ya Pili — Panya Mdogo na Wimbo wa Bundi Usiku (picha)",
+        ch3Alt: "Sura ya Tatu — Karamu ya Tai na Mwisho wa Harusi (picha)",
         ch1Title: "SURA YA KWANZA — HARUSI KUBWA MSITUNI",
         ch1: [
           "Kisa hiki kilitokea katika msitu mkubwa, mweusi na mnene, mbali sana na vijiji na miji.",
@@ -1131,6 +1171,16 @@
       document.getElementById("ch2-title").textContent = data.ch2Title;
       document.getElementById("ch3-title").textContent = data.ch3Title;
       document.getElementById("credits-title").textContent = data.creditsTitle;
+
+      const ch1Img = document.getElementById("ch1-img");
+      const ch2Img = document.getElementById("ch2-img");
+      const ch3Img = document.getElementById("ch3-img");
+      ch1Img.src = CHAPTER_MEDIA.ch1;
+      ch2Img.src = CHAPTER_MEDIA.ch2;
+      ch3Img.src = CHAPTER_MEDIA.ch3;
+      ch1Img.alt = data.ch1Alt;
+      ch2Img.alt = data.ch2Alt;
+      ch3Img.alt = data.ch3Alt;
 
       renderParagraphs("ch1-body", data.ch1);
       renderParagraphs("ch2-body", data.ch2);

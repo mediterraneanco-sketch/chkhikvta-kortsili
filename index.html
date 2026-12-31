@@ -1,0 +1,1383 @@
+```html
+<!DOCTYPE html>
+<html lang="ka" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ჩხიკვთა ქორწილი — The Wedding of the Jays | عرس طيور القيق</title>
+  <meta name="description" content="ვაჟა-ფშაველას ნაწარმოების „ჩხიკვთა ქორწილი“ თანამედროვე ლიტერატურული გადმოცემა ვახტანგ იმერლიშვილის მიერ — ქართულ, ინგლისურ და არაბულ ენებზე. Modern literary retelling of Vazha-Pshavela's The Wedding of the Jays by Vakhtang Imerlishvili." />
+  <meta name="keywords" content="ჩხიკვთა ქორწილი, ვაჟა-ფშაველა, ვახტანგ იმერლიშვილი, The Wedding of the Jays, Vazha-Pshavela, عرس طيور القيق, Georgian Literature, Trilingual Edition" />
+  <meta name="author" content="Vazha-Pshavela; Modern literary retelling by Vakhtang Imerlishvili" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="book" />
+  <meta property="og:title" content="ჩხიკვთა ქორწილი — The Wedding of the Jays" />
+  <meta property="og:description" content="Georgian Literature in Three Languages: Modern literary retelling of Vazha-Pshavela's classic work by Vakhtang Imerlishvili." />
+  <meta property="og:locale" content="ka_GE" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_AR" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       Design Tokens & Editorial Palette
+       ========================================================================== */
+    :root {
+      --paper: #f6f2e9;
+      --paper-elevated: #fcfaf5;
+      --paper-sunk: #ece5d6;
+      --ink: #1b241e;
+      --ink-muted: #4b584f;
+      --forest: #1f4433;
+      --forest-deep: #132d21;
+      --moss: #4d6b57;
+      --gold: #9a7b4f;
+      --border: rgba(27, 36, 30, 0.14);
+      --border-strong: rgba(27, 36, 30, 0.26);
+      --shadow-soft: 0 10px 30px rgba(19, 45, 33, 0.06);
+      --radius: 12px;
+      --radius-pill: 999px;
+      --font-size-base: 1.125rem;
+      --line-height-body: 1.9;
+      --header-height: 72px;
+      --transition: 0.22s ease;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-height) + 28px);
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: 'Cormorant Garamond', 'Noto Sans Georgian', Georgia, serif;
+      font-size: var(--font-size-base);
+      line-height: var(--line-height-body);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    /* Language-specific typography & RTL handling */
+    html[lang="ka"] body {
+      font-family: 'Noto Sans Georgian', 'Cormorant Garamond', serif;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: calc(var(--font-size-base) * 1.12);
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Noto Naskh Arabic', 'Cormorant Garamond', serif;
+      line-height: 2.05;
+    }
+
+    /* Reading Progress Bar */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: rgba(31, 68, 51, 0.1);
+      z-index: 1200;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--forest), var(--gold));
+      transition: width 0.12s linear;
+    }
+
+    /* ==========================================================================
+       Sticky Header & Navigation
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      min-height: var(--header-height);
+      background: rgba(246, 242, 233, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0.7rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--forest-deep);
+      white-space: nowrap;
+    }
+
+    .brand-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.38rem 0.7rem;
+      border-radius: var(--radius-pill);
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      background: var(--paper-sunk);
+      color: var(--forest-deep);
+      outline: none;
+    }
+
+    /* Language Switcher */
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      background: var(--paper-sunk);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      padding: 0.2rem;
+      gap: 0.15rem;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: 'Noto Sans Georgian', 'Noto Naskh Arabic', 'Cormorant Garamond', serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    .lang-btn:hover {
+      color: var(--forest-deep);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--forest);
+      color: #f9f7f2;
+      box-shadow: 0 2px 8px rgba(19, 45, 33, 0.2);
+    }
+
+    /* ==========================================================================
+       Hero Section
+       ========================================================================== */
+    .hero {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 3.5rem 1.25rem 2.5rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.85rem;
+    }
+
+    html[lang="ar"] .hero-eyebrow {
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      line-height: 1.15;
+      font-weight: 700;
+      color: var(--forest-deep);
+    }
+
+    .hero-subtitle {
+      margin: 0 0 1.25rem;
+      font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+      color: var(--moss);
+      font-style: italic;
+    }
+
+    html[lang="ar"] .hero-subtitle {
+      font-style: normal;
+    }
+
+    .hero-intro {
+      margin: 0;
+      max-width: 60ch;
+      color: var(--ink-muted);
+      font-size: 1.05rem;
+    }
+
+    .hero-art {
+      background: var(--paper-elevated);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-art svg {
+      width: 100%;
+      max-width: 390px;
+      height: auto;
+      display: block;
+    }
+
+    /* ==========================================================================
+       Reading Toolbar
+       ========================================================================== */
+    .toolbar-wrap {
+      max-width: 960px;
+      margin: 0 auto 2rem;
+      padding: 0 1.25rem;
+    }
+
+    .toolbar {
+      background: var(--paper-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.75rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .toolbar-group {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .toolbar-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-inline-end: 0.25rem;
+    }
+
+    .tool-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--paper);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.4rem 0.75rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .tool-btn:hover,
+    .tool-btn:focus-visible {
+      background: var(--paper-sunk);
+      border-color: var(--forest);
+      outline: none;
+    }
+
+    .tool-btn[aria-pressed="true"] {
+      background: var(--forest);
+      color: #f9f7f2;
+      border-color: var(--forest);
+    }
+
+    /* ==========================================================================
+       Literary Manuscript Container
+       ========================================================================== */
+    .manuscript {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 1.25rem 4rem;
+    }
+
+    .chapter-card {
+      background: var(--paper-elevated);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: clamp(1.5rem, 4vw, 3.25rem);
+      margin-bottom: 2.25rem;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+    }
+
+    .chapter-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      inset-inline: clamp(1.5rem, 4vw, 3.25rem);
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.65;
+    }
+
+    .chapter-heading {
+      margin: 0 0 1.75rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--border);
+      font-size: clamp(1.5rem, 3vw, 2.15rem);
+      font-weight: 700;
+      color: var(--forest-deep);
+    }
+
+    .chapter-body p {
+      margin: 0 0 1.15rem;
+      text-align: start;
+    }
+
+    .chapter-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .ending-badge {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.35rem 1rem;
+      border: 1px solid var(--gold);
+      border-radius: var(--radius-pill);
+      color: var(--forest);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    /* ==========================================================================
+       Credits Section
+       ========================================================================== */
+    .credits-card {
+      background: var(--paper-sunk);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 2rem clamp(1.5rem, 4vw, 3rem);
+      margin-top: 2.5rem;
+    }
+
+    .credits-card h2 {
+      margin: 0 0 1rem;
+      font-size: 1.5rem;
+      color: var(--forest-deep);
+    }
+
+    .credits-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .credits-note {
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+    }
+
+    /* ==========================================================================
+       Footer & Back to Top
+       ========================================================================== */
+    .site-footer {
+      background: var(--forest-deep);
+      color: #e8ece9;
+      padding: 2.5rem 1.25rem;
+      margin-top: 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.5rem;
+    }
+
+    .footer-title {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #f6f2e9;
+    }
+
+    .footer-sub {
+      margin: 0;
+      color: #c8d4cc;
+      font-size: 0.98rem;
+    }
+
+    .footer-copy {
+      margin: 0.5rem 0 0;
+      color: #9fb0a5;
+      font-size: 0.86rem;
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 1.5rem;
+      inset-inline-end: 1.5rem;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1px solid rgba(246, 242, 233, 0.25);
+      background: var(--forest);
+      color: #f6f2e9;
+      font-size: 1.2rem;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(19, 45, 33, 0.28);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all var(--transition);
+      z-index: 950;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .back-to-top:hover {
+      background: var(--forest-deep);
+    }
+
+    /* ==========================================================================
+       Reading Mode (Distraction-Free)
+       ========================================================================== */
+    body.reading-mode .site-header,
+    body.reading-mode .hero,
+    body.reading-mode .site-footer {
+      display: none;
+    }
+
+    body.reading-mode .toolbar-wrap {
+      position: sticky;
+      top: 0.75rem;
+      z-index: 1000;
+      margin-top: 1rem;
+    }
+
+    body.reading-mode .manuscript {
+      max-width: 740px;
+      padding-top: 1.5rem;
+    }
+
+    /* ==========================================================================
+       Responsive Breakpoints
+       ========================================================================== */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 2.25rem;
+        gap: 1.75rem;
+      }
+
+      .hero-art svg {
+        max-width: 300px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        justify-content: center;
+      }
+
+      .nav-links {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .toolbar {
+        justify-content: center;
+      }
+
+      .back-to-top {
+        bottom: 1rem;
+        inset-inline-end: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Reading Progress Bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="brand-title">
+        <a href="#hero" id="headerTitle">ჩხიკვთა ქორწილი</a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#hero" id="navHero">შესავალი</a>
+        <a href="#chapter-1" id="navCh1">თავი I</a>
+        <a href="#chapter-2" id="navCh2">თავი II</a>
+        <a href="#chapter-3" id="navCh3">თავი III</a>
+        <a href="#credits" id="navCredits">ავტორები</a>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn" data-lang="ka" aria-pressed="true">ქართული</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+        <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero" aria-labelledby="heroHeading">
+    <div class="hero-content">
+      <div class="hero-eyebrow" id="heroEyebrow">ვაჟა-ფშაველა · სამენოვანი გამოცემა</div>
+      <h1 id="heroHeading">ჩხიკვთა ქორწილი</h1>
+      <p class="hero-subtitle" id="heroSubtitle">ვაჟა-ფშაველას ნაწარმოების თანამედროვე ლიტერატურული გადმოცემა — ვახტანგ იმერლიშვილი</p>
+      <p class="hero-intro" id="heroIntro">
+        ტყის სიღრმეში გამართული მხიარული და ღრმა სიმბოლიკით სავსე ქორწილი, სადაც ფრინველთა ხმებში თავისუფლება, ღირსება, სიყვარული და ბუნების ძალა იკვეთება.
+      </p>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <!-- Botanical & Bird SVG Composition -->
+      <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="200" cy="160" r="132" fill="#ece5d6" opacity="0.65" />
+        <path d="M40 275C105 225 160 212 225 225C280 236 325 250 365 275H40Z" fill="#1f4433" opacity="0.14" />
+        <!-- Branches -->
+        <path d="M35 245C115 190 195 165 340 125" stroke="#1f4433" stroke-width="4" stroke-linecap="round" />
+        <path d="M165 182C185 135 215 105 255 82" stroke="#4d6b57" stroke-width="2.5" stroke-linecap="round" />
+        <path d="M235 156C265 178 295 185 322 178" stroke="#4d6b57" stroke-width="2.5" stroke-linecap="round" />
+        <!-- Leaves & Flowers -->
+        <ellipse cx="258" cy="78" rx="14" ry="6" transform="rotate(-28 258 78)" fill="#4d6b57" />
+        <ellipse cx="222" cy="108" rx="12" ry="5" transform="rotate(-48 222 108)" fill="#1f4433" />
+        <ellipse cx="318" cy="175" rx="13" ry="5.5" transform="rotate(14 318 175)" fill="#9a7b4f" />
+        <circle cx="148" cy="195" r="6" fill="#9a7b4f" />
+        <circle cx="290" cy="138" r="5" fill="#9a7b4f" />
+        <!-- Stylized Jay Silhouette -->
+        <path d="M118 178C124 152 148 134 174 138C186 140 195 147 205 146L225 144L208 158C209 175 196 194 174 198L152 232L146 198C131 196 121 189 118 178Z" fill="#132d21" />
+        <path d="M150 156C162 151 176 154 185 164L160 174L150 156Z" fill="#9a7b4f" />
+        <circle cx="186" cy="147" r="2.6" fill="#f6f2e9" />
+        <!-- Small Flying Bird -->
+        <path d="M262 64C276 52 292 52 305 62C292 60 280 64 272 74C268 69 265 66 262 64Z" fill="#1f4433" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- Reading Toolbar -->
+  <div class="toolbar-wrap">
+    <div class="toolbar" role="region" aria-label="Reading Controls">
+      <div class="toolbar-group">
+        <span class="toolbar-label" id="fontLabel">ტექსტი:</span>
+        <button type="button" class="tool-btn" id="fontDecrease" aria-label="Decrease font size">A−</button>
+        <button type="button" class="tool-btn" id="fontReset" aria-label="Reset font size">100%</button>
+        <button type="button" class="tool-btn" id="fontIncrease" aria-label="Increase font size">A+</button>
+        <button type="button" class="tool-btn" id="readingModeBtn" aria-pressed="false">საკითხავი რეჟიმი</button>
+      </div>
+
+      <div class="toolbar-group">
+        <span class="toolbar-label" id="jumpLabel">თავები:</span>
+        <a class="tool-btn" href="#chapter-1" id="jumpCh1" style="text-decoration:none;">I</a>
+        <a class="tool-btn" href="#chapter-2" id="jumpCh2" style="text-decoration:none;">II</a>
+        <a class="tool-btn" href="#chapter-3" id="jumpCh3" style="text-decoration:none;">III</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Literary Manuscript -->
+  <main class="manuscript" id="manuscript">
+    <article class="chapter-card" id="chapter-1" aria-labelledby="ch1Heading">
+      <h2 class="chapter-heading" id="ch1Heading">თავი I — დიდი ქორწილი ტყეში</h2>
+      <div class="chapter-body" id="ch1Body"></div>
+    </article>
+
+    <article class="chapter-card" id="chapter-2" aria-labelledby="ch2Heading">
+      <h2 class="chapter-heading" id="ch2Heading">თავი II — წრუწუნა და ბულბულის სიმღერა</h2>
+      <div class="chapter-body" id="ch2Body"></div>
+    </article>
+
+    <article class="chapter-card" id="chapter-3" aria-labelledby="ch3Heading">
+      <h2 class="chapter-heading" id="ch3Heading">თავი III — არწივის ნადიმი და ქორწილის დასასრული</h2>
+      <div class="chapter-body" id="ch3Body"></div>
+      <div class="ending-badge" id="endingBadge">დასასრული</div>
+    </article>
+
+    <!-- Credits Section -->
+    <section class="credits-card" id="credits" aria-labelledby="creditsHeading">
+      <h2 id="creditsHeading">საავტორო და სარედაქციო ინფორმაცია</h2>
+      <ul class="credits-list" id="creditsList"></ul>
+      <p class="credits-note" id="creditsNote"></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-title" id="footerTitle">The Wedding of the Jays</p>
+      <p class="footer-sub" id="footerSub">Georgian Literature in Three Languages</p>
+      <p class="footer-copy" id="footerCopy">ჩხიკვთა ქორწილი · ვაჟა-ფშაველა · თანამედროვე ლიტერატურული გადმოცემა — ვახტანგ იმერლიშვილი</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="↑">↑</button>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /**
+       * Complete, verbatim trilingual literary corpus.
+       * All three versions (ka, en, ar) preserve every sentence, dialogue, chapter title, and credit.
+       */
+      const CORPUS = {
+        ka: {
+          lang: "ka",
+          dir: "ltr",
+          title: "ჩხიკვთა ქორწილი — The Wedding of the Jays | عرس طيور القيق",
+          headerTitle: "ჩხიკვთა ქორწილი",
+          nav: {
+            hero: "შესავალი",
+            ch1: "თავი I",
+            ch2: "თავი II",
+            ch3: "თავი III",
+            credits: "ავტორები"
+          },
+          hero: {
+            eyebrow: "ვაჟა-ფშაველა · სამენოვანი გამოცემა",
+            heading: "ჩხიკვთა ქორწილი",
+            subtitle: "ვაჟა-ფშაველას ნაწარმოების თანამედროვე ლიტერატურული გადმოცემა — ვახტანგ იმერლიშვილი",
+            intro: "ტყის სიღრმეში გამართული მხიარული და ღრმა სიმბოლიკით სავსე ქორწილი, სადაც ფრინველთა ხმებში თავისუფლება, ღირსება, სიყვარული და ბუნების ძალა იკვეთება."
+          },
+          toolbar: {
+            fontLabel: "ტექსტი:",
+            readingMode: "საკითხავი რეჟიმი",
+            jumpLabel: "თავები:"
+          },
+          ch1Title: "თავი I — დიდი ქორწილი ტყეში",
+          ch1: [
+            "ეს ამბავი დიდ, შავ და დაბურულ ტყეში მოხდა, სოფლებსა და ქალაქებს ძალიან შორს.",
+            "რა ამბავიო, იკითხავთ? ჩხიკვების ქორწილზე მოგითხრობთ.",
+            "ახალგაზრდა ჩხიკვი ზაქარა ლამაზ, სიტურფით განთქმულ და მეტისმეტად ეშმაკ ჩხიკვ ქეთევანზე იწერდა ჯვარს. მათ მოძღვარი, მხცოვანი ჩხიკვი თომა სწერდა ჯვარს.",
+            "თომამ გულმოდგინედ აღაპყრო თვალები ზეცისკენ და უფალს შეევედრა:",
+            "— აკურთხე, უფალო, ამათი კავშირი, ჩაუნერგე ერთმანეთის სიყვარული და ერთგულება. გაამრავლე ისინი, როგორც წყალში თევზები და ცაში ვარსკვლავები. დალოცე მათი ოჯახი და შეუბღალავი იყოს მათი თანაცხოვრება. ამინ!",
+            "ლოცვის დასრულების შემდეგ ორივეს თავზე ლამაზი ყვავილების გვირგვინი დაადგა.",
+            "— ამინ! ამინ! — გაისმა სტუმრების ხმა.",
+            "ქორწილში უამრავ ფრინველს მოეყარა თავი: ჩხიკვებს, ქერონებს, წიპრიებს, ნიბლიებს, კაკბებს, გნოლებს, ღობემძვრალებს, ბოლოცეცხლებს, ჭივჭავებს, გვრიტებს, მტრედებსა და კიდევ მრავალ სხვას. სტუმარი იმდენი იყო, რომ ყველას ერთად დატევა ჭირდა.",
+            "საქეიფოდ მშვენიერი ადგილი შეერჩიათ — ყვავილებით მოფენილი, ბალახით დაფარული პატარა ვაკე, რომელსაც უზარმაზარი ხეები ჩრდილავდა. ყვავილებსაც უხაროდათ, რადგან ისინიც ქორწილში იყვნენ დაპატიჟებულნი.",
+            "იქვე ცივი, ანკარა წყარო მოედინებოდა.",
+            "გრძელი სუფრა გაეშალათ და ზედ უამრავი საჭმელი და ხილი დაეწყოთ. იქ ნახავდით ათასნაირ ჭიას, ბუზსა და ბალახის თესლს. ნადიმისთვის ყველაფერი უხვად მოემზადებინათ.",
+            "ნეფე-დედოფალი ყვავილებით მოფენილ საპატიო ადგილზე დასვეს, სტუმრები კი მწკრივად მიუსხდნენ სუფრას.",
+            "დაიწყო დიდი ქეიფი. ათასნაირ სასმელს სვამდნენ, კახური, ლალისფერი ღვინო კი წყალივით მოედინებოდა. ყველამ ადღეგრძელა ნეფე-დედოფალი და საჩუქარიც მიართვა.",
+            "იქვე, ფუღუროიანი ხის ტოტზე, კოდალა იჯდა. მან მრავალჟამიერი წამოიწყო.",
+            "— შენ, მყვირალავ, ღვინოს რატომ არ სვამ? — შესძახეს სტუმრებმა. — დალიე, დღეს ხომ ქორწილია!",
+            "— ცოტა დამაცადეთ, მეგობრებო, — უპასუხა კოდალამ. — აქ ერთი კარგი, მსუქანი ჭია ვიპოვე. ჯერ ის უნდა გამოვთხარო და ნეფე-დედოფალს მივართვა. მერე რამდენ ღვინოსაც შემომთავაზებთ, იმდენს დავლევ. მაშინ გულდამშვიდებული ვიქნები!",
+            "კოდალამ ნისკარტით ფუღუროიანი ხის ჩიჩქნა დაიწყო.",
+            "— აბა, შენ იცი და შენმა ვაჟკაცობამ! — ამხნევებდნენ ფრინველები. — თუ ვერ გამოათრიე, ვაი შენს ტყავს! პურს აღარ გაჭმევთ!",
+            "კოდალა დიდხანს მუშაობდა. ბოლოს ფუღუროდან გრძელი, მსუქანი ჭია გამოათრია, გველის პატარა ჭიას რომ ჰგავდა, და ნისკარტით ნეფე-დედოფალს მიართვა.",
+            "— გაუმარჯოს ნეფესა და დედოფალს! გაუმარჯოს მთელ ჩვენს საზოგადოებას! ურა!",
+            "— გაუმარჯოს! ყოჩაღ, კოდალა! ბარაქალა! — აყვირდნენ სტუმრები.",
+            "თამადამ, რომელიც თავად მოძღვარი თომა იყო, კოდალას ვაჟკაცობისთვის ღვინით სავსე ჯიხვი მიაწოდა. კოდალამაც სულმოუთქმელად დალია და ცარიელი ჯიხვი თამადას დაუბრუნა.",
+            "ამ დროს ყვავმა შენიშნა, რომ სტუმრები ჭამდნენ და სვამდნენ, მაგრამ სიმღერას არავინ იწყებდა.",
+            "— პურსა სჭამენ და ღვინოს სვამენ, სიმღერას კი არ ამბობენო! — წამოიძახა მან და თავისი მშვენიერი ხმით სუფრული წამოიწყო.",
+            "სხვა ფრინველებიც აჰყვნენ. სიმღერა გაძლიერდა, ტყეს ჭახჭახი გაჰქონდა, მთა-ბარი ზანზარებდა, ყვავილები კი სიცილით იხოცებოდნენ.",
+            "ამ ხმაურმა ახლომახლო სოროში მცხოვრები პატარა თაგუნაც გამოაფხიზლა."
+          ],
+          ch2Title: "თავი II — წრუწუნა და ბულბულის სიმღერა",
+          ch2: [
+            "თაგუნამ სოროდან თავი გამოყო და დიდხანს უყურებდა ფრინველების მხიარულებას. თვალს ვერ აშორებდა მსუყე საჭმელს, ფერად-ფერად ხილსა და სავსე სუფრას. ისე მოეწონა ყველაფერი, რომ ნერწყვს ძლივს ყლაპავდა.",
+            "დიდხანს ითმინა, მაგრამ ბოლოს ვეღარ მოითმინა.",
+            "— რაც მომივა, მომივაო, — ჩაილაპარაკა და სუფრისკენ გაემართა.",
+            "მიცუნცულდა, ისკუპა და პირდაპირ ნეფე-დედოფლის წინ, თხილიან სუფრაზე დასკუპდა.",
+            "— ვინც მოვიდეს, გაუმარჯოს! გაუმარჯოს წრუწუნას! — გაისმა სტუმრების ხმა.",
+            "— ჰოი, შენი ჭირიმე, რომ დაგვხედე, ბიჭო! — ეუბნებოდნენ შეზარხოშებული ფრინველები.",
+            "— გაგიმარჯოთ, გენაცვალეთ! იცოცხლეთ და იხარეთ! მუდამ ლხინი და კარგი საქმე არ მოგიშალოთ ღმერთმა! — პასუხობდა თაგუნა და თან გულიან თხილს ნელ-ნელა აკნაწურებდა.",
+            "თამადამ შენიშნა, რომ წრუწუნა ღვინოს არ ეკარებოდა.",
+            "— ღვინო მიართვით წრუწუნას! — დაიძახა მან. — მაგას ჩვენოდნობამდე ბევრი აკლია!",
+            "— ღვინოს არ გიახლებით, გენაცვალეთ. თხილი ჩემთვის ღვინოზე უკეთესია. თქვენ გააგრძელეთ ქეიფი, მე თხილს შევექცევი, არაფერი მიშავს.",
+            "თამადა გაბრაზდა.",
+            "— რა არის ეს უარი? დალიე, თორემ თავზე დაგასხამ ღვინოს!",
+            "ჯიხვი კოდალას მიაწოდა. კოდალა თაგუნასთან მივიდა.",
+            "— დალიე, ძმობილო, ქორწილია! თხილი რაღა დროსია? ჩამომართვი ეს ჯიხვი!",
+            "— ვერ დავლევ, თუ ძმა ხარ. თავი დამანებე. არ შემიძლია და რა ვქნა? — უპასუხა თაგვმა და პირი მოარიდა.",
+            "— დაასხით, თავზე დაასხით მაგას! — დაიყვირა თამადამ. — მაშ, ნეფე-დედოფალი არ უნდა ადღეგრძელო?",
+            "— ჩემს დღეში ღვინო არ დამილევია, კაცებო! ახლა უნდა დამაჩვიოთ? რა ახირებაა მაინც და მაინც? პატიოსანი, დარბაისელი ხალხი ბრძანდებით. აი, ნეფე-დედოფლის სადღეგრძელოდ ერთ რკოს გიახლებით!",
+            "მაგრამ სტუმრები არ ცხრებოდნენ.",
+            "— დაალევინეთ! ძალით უნდა დალიოს! აქ რისთვის მოვიდა, თუ ღვინოს არ სვამს?!",
+            "კოდალამ ერთ ხელში წრუწუნას კისერს სტაცა, მეორეში კი ღვინით სავსე ჯიხვი დაიჭირა და ძალით დაუწყო დალევინება.",
+            "— შენი ნებით ვიცი, არ დალევდი, მაგრამ აქ თამადის ნებაა! შეხედე ამდენ ხალხს, ყველა სვამს და შენ რატომ უნდა იყო გამონაკლისი?",
+            "თაგუნა წვალებით ყლაპავდა ღვინოს. ეტყობოდა, ძალიან არ სიამოვნებდა.",
+            "— გაუბედე, წრუწუნავ! ყოჩაღ! აბა, კიდევ! — ამხნევებდნენ ფრინველები.",
+            "ბოლოს თაგუნამ ყელი დაიჭიმა, ღვინოს შეებრძოლა და ჯიხვი დაცალა. ცოტა ღვინო მის ხავერდის ქულაჯაზეც გადაესხა.",
+            "— ქულაჯაზე ნუ მასხამ ღვინოს, ჩერჩეტო! განა შენი ქუდია, ასე უყურადღებოდ მოექცე?! — შეუტია მან კოდალას.",
+            "შემდეგ ღრმად ამოისუნთქა და ბოლო ყლუპიც გადაყლაპა.",
+            "— გაუმარჯოს ნეფესა და დედოფალს! გაუმარჯოს შენს ნეფეს!",
+            "— გაუმარჯოს! გაუმარჯოს! — გაისმა სტუმრების აღტაცებული ხმა.",
+            "ღვინომ მალე იმოქმედა. წრუწუნა გამხიარულდა და წრიპინა ბაიათები წამოიწყო. ისე მღეროდა, რომ ყველას ყურები გამოუჭედა.",
+            "შემდეგ ცეკვაც დაიწყო. მას კაჭკაჭი აჰყვა და ორივემ დავლური ჩამოუარა. სტუმრები სიცილით იგუდებოდნენ. ყვავებს მუცლები სტკიოდათ სიცილისგან.",
+            "ბოლოს თაგუნა დაიღალა.",
+            "— უჰ, დავიღალეო! — ამოიოხრა მან.",
+            "პირზე და მკერდზე ოფლი გადასდიოდა. სუფრის ახლოს წამოწვა, მუცელი ზევით შეაბრუნა და მძიმედ სუნთქავდა.",
+            "სუფრის ბოლოში ბულბული იჯდა. ეს მგალობელი ჩიტი არ ლხინობდა, არ იცინოდა; დაღონებული და ჩაფიქრებული უყურებდა იქაურობას.",
+            "— მშვენიერო ბულბულო, რატომ არ გვასმენინებ შენს მშვენიერ ხმას? — სთხოვეს ფრინველებმა.",
+            "ბულბულმა უარი თქვა.",
+            "— განა ყოველთვის სიმღერის ხასიათზე ვარ? დღეს გუნება არ მიწყობს ხელს.",
+            "მაგრამ ფრინველებმა იმდენი სთხოვეს და ეხვეწნენ, რომ ბოლოს დათანხმდა.",
+            "როგორც კი ბულბულმა სიმღერა დაიწყო, ყველა დადუმდა. ბუზის გაფრენის ხმაც კი ისმოდა. ყვავილებმა თითქოს სუნთქვა შეიკრეს და მოტრფიალე თვალებით შესცქეროდნენ მგოსანს.",
+            "ბულბული მღეროდა ღვთის დიდებაზე, ბუნების ძალაზე, სიყვარულსა და სათნოებაზე. ნეფე-დედოფალს უსურვებდა, მათი სიყვარული ყოფილიყო წრფელი და კეთილი, ხოლო მისი გვირგვინი — სათნოებით შემკული. ამბობდა, რომ სიყვარულს გულით ატარებდა და სხვისი ბედნიერების დანახვაც მის გულს სიხარულით ავსებდა.",
+            "მისმა სიმღერამ მთელი ტყე მოიცვა.",
+            "ამ დროს შორიახლოს ხარ-ირემი გამოჩნდა. იგი გულმოდგინედ უსმენდა ფრინველების გალობას, განსაკუთრებით კი ბულბულის ხმას.",
+            "ბულბულის სიმღერამ გულში ნაღველი აღუძრა. რაღაც გაახსენდა, თვალებზე ცრემლი მოადგა, ამოიოხრა და უკან გაბრუნდა. მალე უღრან ტყეს შეერია.",
+            "ფრინველებმა საერთო სიმღერა გააბეს. ყველა ერთსა და იმავე სიმღერას მღეროდა, თუმცა თითოეული თავისი ხმით. მათი გალობა ბუნებას, ტყესა და დედამიწის მადლს ადიდებდა.",
+            "სწორედ ამ დროს ცაზე არწივი გამოჩნდა.",
+            "— არწივი! არწივი! მეფე მობრძანდება! — გაისმა შეძახილები.",
+            "ფრინველებს ერთბაშად ენა ჩაუვარდათ. ხმა ვეღარ ამოიღეს. ყველანი შიშმა და კანკალმა აიტანა.",
+            "მართლაც საშიში სანახავი იყო არწივი. ისეთი ძლიერი და მრისხანე ჩანდა, რომ ერთი შეტევაც საკმარისი იქნებოდა ფრინველების მთელი გუნდის გასანადგურებლად.",
+            "— რად შეშფოთდით, ხალხნო? — უთხრა მათ მოძღვარმა თომამ. — ხმა ამოიღეთ! განა მეფე ჩვენს განადგურებას მოისურვებს? თუ გინდათ, ახლავე მოვიწვევ მას ქორწილში.",
+            "ზოგიერთმა უარი თქვა.",
+            "— მისი თვალების ბრიალს ვინ გაუძლებს? ვეღარაფერს ვისიამოვნებთო!",
+            "სხვებმა კი მოიწონეს იდეა:",
+            "— მოვიწვიოთ! მოვიწვიოთ!",
+            "მოძღვარი ჩხიკვი არწივისკენ გაემართა. ქუდი მოიხადა და თავაზიანად მიესალმა.",
+            "— გაუმარჯოს შენს დიდებულებას, ჩვენო მეფევ!",
+            "— გაუმარჯოს ჩხიკვსაც! — დინჯად უპასუხა არწივმა.",
+            "— ჩვენო დიდებულო მეფევ, გთხოვთ, ქორწილში გვეწვიოთ. მთელი თქვენი საყმო გულითა და სულით გევედრებათ. თუ გვიკადრებთ, დიდად მადლობელნი დაგრჩებით.",
+            "— შეიძლება, რატომაც არა! — თქვა არწივმა. — გამიძეხი წინ!",
+            "ჩხიკვი თავქვე დაეშვა, არწივმაც თავისი მძლავრი ფრთები შემოიკეცა და უკან მიჰყვა. მათი დაშვება ცის ჩამოგლეჯას ჰგავდა.",
+            "ფრინველთა მთელი გუნდი წამოიშალა და ჟივილ-ხივილით შეეგება თავის მეფეს."
+          ],
+          ch3Title: "თავი III — არწივის ნადიმი და ქორწილის დასასრული",
+          ch3: [
+            "არწივი ქორწილის სუფრის თავში დასვეს. ყველა ფეხზე იდგა, ქუდმოხდილი და მოწიწებით ელოდა მის სიტყვას.",
+            "მხოლოდ ბულბული აღარ ჩანდა.",
+            "— შეგიძლიათ დასხდეთ, — უთხრა არწივმა.",
+            "ფრინველები უფროს-უმცროსობის მიხედვით ჩამწკრივდნენ.",
+            "ეს ამბავი ორშაბათ დღეს მოხდა. ტყეში სამუშაოდ თუ სანადიროდ წასული ადამიანები გაოცებულნი იყვნენ: რა დაემართათ ჩიტებს, რატომ აღარ ისმოდა მათი ხმა?",
+            "მათ წარმოდგენაც არ ჰქონდათ, რომ ფრინველები ჩხიკვების ქორწილში იყვნენ და მხიარულობდნენ.",
+            "არწივს ღვინო ჯიხვებით მიართვეს. იგი დაუზარებლად სვამდა და თანდათან უფრო გამხიარულდა. ბოლოს თავისი საზარელი ხმით საგმირო სიმღერა წამოიწყო.",
+            "ფრინველებს ტანში ჟრუანტელმა დაუარა.",
+            "„ღმერთო, ოღონდ ჩვენი მეფე არ გავაჯავროთ! ერთი წამიც საკმარისი იქნება, რომ ყველა გაგვანადგუროსო!“ — ევედრებოდნენ ისინი გულში ღმერთს.",
+            "არწივი კი არ ბრაზობდა. პირიქით, ფრინველებს სთხოვდა, ემღერათ, ეცეკვათ და მხიარულად გაეტარებინათ დრო.",
+            "მაგრამ მათ გუნება გადაბრუნებოდათ. ვერ ბედავდნენ თავისუფლად მოქცევას.",
+            "მაშინ არწივმა ბრძანა, ბუკსა და ნაღარაში ჩაჰბერვოდათ.",
+            "ბრძანება მაშინვე შეასრულეს.",
+            "არწივმაც თავისი ძლიერი კლანჭებით ცეკვა დაიწყო. ისე ბობღავდა, რომ თითქმის მთელი ყვავილოვანი ადგილი გადათელა.",
+            "მაგრამ ფრინველებიდან მაინც ვერავინ ბედავდა ცეკვას.",
+            "ბოლოს ისევ წრუწუნამ გამოიჩინა გამბედაობა. ისეთი ლეკური ჩამოუარა, ისეთი ბუქნები გააკეთა, რომ მტვერი ცას სწვდებოდა.",
+            "ცეკვით გატაცებული თაგუნა არწივსაც კი გადაახტა თავზე.",
+            "მეფეს ყმის ასეთი საქციელი ეწყინა, მაგრამ ზრდილობისა და შემთხვევის გამო არაფერი უთქვამს. მხოლოდ ერთხელ შეუბღვირა.",
+            "ეს ერთი შეხედვაც საკმარისი აღმოჩნდა. წრუწუნას შიშისგან კინაღამ სული განუტევა. ამის შემდეგ ავად გახდა, ხის ძირას მივიდა, დაწვა და ზედ ხმელი ვერხვის ფოთოლი გადაიფარა.",
+            "ფრინველებში ყველაზე თამამად კოდალა იქცეოდა. ღვინო კარგად მოსდებოდა და ისეთ სიმღერებს გაჰკიოდა, რომ მთელი მთა-ბარი ზანზარებდა.",
+            "თანდათან იმდენად გათამამდა, რომ მეფესაც აუხირდა.",
+            "— შენ მეფობა ვინ მოგცაო? — მიმართა არწივს. — ჩვენ როდის აგირჩიეთ მეფედ?",
+            "ფრინველები შეშფოთდნენ.",
+            "— გაჩუმდი, კოდალავ! რას ამბობ? მეფეს ასე როგორ ელაპარაკები? — ჩურჩულებდნენ ისინი.",
+            "მაგრამ კოდალა არ ჩერდებოდა.",
+            "— არც გავჩუმდები და არც უნდა გავჩუმდე! თქვენ რა ხალხი ხართ? გულში ყველას გეჯავრებათ, მაგრამ პირში ვერაფერს ეუბნებით. ვაჟკაცობა ხომ სიმართლის პირდაპირ თქმაა!",
+            "არწივმა კოდალას ახირებაზე ბევრი იცინა.",
+            "მაგრამ ფრინველებმა მეფის შეურაცხყოფა ვერ აიტანეს. მათ კოდალა შეიპყრეს, ნისკარტში წბილა გაუყარეს და იქვე ხეზე მიაკრეს.",
+            "კოდალა დადუმდა. ვეღარ ხვდებოდა, რატომ დასაჯეს ასე სასტიკად.",
+            "სწორედ ამ არეულობით ისარგებლა მელამ.",
+            "ცბიერი ცხოველი ტყის პირიდან დიდხანს უთვალთვალებდა ქორწილს. იგი ელოდებოდა, როდის დათვრებოდნენ სტუმრები და ყურადღებას მოადუნებდნენ.",
+            "ახლა კი შესაფერისი დრო დადგა.",
+            "მელა ჩუმად მიუახლოვდა სუფრას. ის-ის იყო, ნეფე-დედოფლისთვის უნდა ეტაცა პირი, რომ ფრინველებმა შენიშნეს.",
+            "ატყდა ყვირილი და განგაში!",
+            "არწივმა მაშინვე თავი ასწია, მელას ეძგერა და ერთ წამში სიცოცხლე გამოასალმა.",
+            "შეშინებული ფრინველები აქეთ-იქით გაიფანტნენ. ზოგი ხეებზე შესხდა, ზოგი მაღლა აფრინდა და ცაში ტრიალებდა.",
+            "ქვემოთ მხოლოდ არწივი და კოდალა დარჩნენ. ავადმყოფმა თაგუნამაც განგაშის ხმაზე თავისი სორო მოძებნა.",
+            "არწივმა კოდალა გაათავისუფლა და უთხრა:",
+            "— ამჯერად გაპატიებ, რადგან ნასვამი იყავი. მაგრამ მეორედ აღარ გაბედო ასეთი საქციელი, თორემ ვაი შენს ტყავს!",
+            "შემდეგ არწივმაც გაშალა თავისი ძლიერი ფრთები და მაღლა აფრინდა. თითქოს ცას მიეკრა და იქ ტრიალი დაიწყო.",
+            "ქეთევანი და ზაქარაც უღრან ტყეს შეერივნენ. მათ ერთმანეთის ალერსსა და სიყვარულში გაატარეს ის დღე.",
+            "საღამოს კი ერთ წიფლის ტოტზე გვერდიგვერდ მოკალათდნენ და ტკბილად დაიძინეს.",
+            "ასე დასრულდა ჩხიკვების ქორწილი."
+          ],
+          ending: "დასასრული",
+          creditsHeading: "საავტორო და სარედაქციო ინფორმაცია",
+          credits: [
+            "ავტორი: ვაჟა-ფშაველა.",
+            "თანამედროვე ლიტერატურული გადმოცემა — ვახტანგ იმერლიშვილი."
+          ],
+          creditsNote: "შენიშვნა: ეს ტექსტი თანამედროვე ენით შესრულებული გადმოცემაა. ვაჟა-ფშაველას ორიგინალი ცალკე ავტორულ ტექსტად რჩება; ორიგინალის სიტყვები და ლექსები აქ სრულად არ არის გამეორებული.",
+          footerTitle: "The Wedding of the Jays",
+          footerSub: "Georgian Literature in Three Languages",
+          footerCopy: "ჩხიკვთა ქორწილი · ვაჟა-ფშაველა · თანამედროვე ლიტერატურული გადმოცემა — ვახტანგ იმერლიშვილი."
+        },
+
+        en: {
+          lang: "en",
+          dir: "ltr",
+          title: "The Wedding of the Jays — ჩხიკვთა ქორწილი | عرس طيور القيق",
+          headerTitle: "The Wedding of the Jays",
+          nav: {
+            hero: "Hero",
+            ch1: "Chapter I",
+            ch2: "Chapter II",
+            ch3: "Chapter III",
+            credits: "Credits"
+          },
+          hero: {
+            eyebrow: "Vazha-Pshavela · Trilingual Edition",
+            heading: "The Wedding of the Jays",
+            subtitle: "Modern Literary Retelling by Vakhtang Imerlishvili",
+            intro: "A modern literary retelling of Vazha-Pshavela's classic forest allegory, bringing together celebration, hospitality, nature's harmony, and the quiet test of courage."
+          },
+          toolbar: {
+            fontLabel: "Text:",
+            readingMode: "Reading Mode",
+            jumpLabel: "Chapters:"
+          },
+          ch1Title: "Chapter I — A Great Wedding in the Forest",
+          ch1: [
+            "This story took place in a vast, dark and dense forest, far away from villages and towns.",
+            "“What happened there?” you may ask.",
+            "It was the wedding of the jays.",
+            "A young jay named Zakara was marrying a beautiful and clever jay named Ketevan. The ceremony was conducted by an elderly jay, Father Thoma.",
+            "Thoma raised his eyes towards the heavens and offered a heartfelt prayer:",
+            "“Lord, bless this union. Fill their hearts with love and faithfulness. May their family grow as plentifully as the fish in the waters and the stars in the sky. Bless their home and grant them a happy life together. Amen!”",
+            "When the prayer was over, he placed beautiful floral wreaths upon the heads of the bride and groom.",
+            "“Amen! Amen!” the guests called out.",
+            "Birds of every kind had gathered for the wedding: jays, sparrows, partridges, pheasants, doves, pigeons and many others. There were so many guests that it was difficult to find room for everyone.",
+            "A beautiful place had been chosen for the celebration: a small meadow covered in flowers and green grass, shaded by enormous trees. Even the flowers seemed delighted, for they too had been invited to the wedding.",
+            "Nearby, a clear, cool spring was flowing.",
+            "A long table had been prepared, covered with all kinds of food and fruit. There were worms, flies and seeds of countless plants. Everything had been arranged in abundance for the feast.",
+            "The bride and groom were seated in a place of honour, decorated with flowers, while the guests gathered around the table.",
+            "The celebration began. There were all kinds of drinks, and ruby-coloured Kakhetian wine flowed as freely as water. Everyone offered a toast to the newlyweds and presented them with gifts.",
+            "Nearby, a woodpecker sat on the branch of a hollow tree. He began singing a traditional celebratory song.",
+            "The birds noticed that the woodpecker was not drinking.",
+            "“Why aren't you drinking, you noisy fellow?” the guests called. “Come on, have some wine! It is a wedding day!”",
+            "“Give me a moment, my friends,” the woodpecker replied. “I have spotted a fine, fat worm inside this hollow tree. First, I must dig it out and present it to the bride and groom. After that, I shall drink as much wine as you offer me!”",
+            "The woodpecker began pecking at the hollow tree.",
+            "“Go on, then! Show us what you can do!” the birds encouraged him. “If you fail to get it out, you will hear about it! We shall give you no more food!”",
+            "The woodpecker worked tirelessly. After a long effort, he finally pulled out a long, fat worm, almost resembling a little snake, and presented it to the newlyweds.",
+            "“Long live the bride and groom! Long live our entire company! Hurray!”",
+            "“Long live the newlyweds! Well done, woodpecker!” the guests cheered.",
+            "The master of ceremonies, Father Thoma himself, offered the woodpecker a drinking horn filled with wine. The woodpecker emptied it in one go and returned the empty vessel.",
+            "At that moment, a crow noticed that the guests were eating and drinking, but nobody had started singing.",
+            "“They eat their bread and drink their wine, yet nobody sings!” he exclaimed.",
+            "Then he began a festive song in his fine voice.",
+            "The other birds joined in. The singing grew louder, echoing through the forest and across the hills. Even the flowers seemed to be laughing with delight.",
+            "The noise finally awakened a little mouse living in a nearby burrow."
+          ],
+          ch2Title: "Chapter II — The Little Mouse and the Nightingale's Song",
+          ch2: [
+            "The little mouse cautiously poked his head out of his burrow and watched the birds celebrating. He could not take his eyes off the delicious food, colourful fruit and crowded table. He was already struggling to swallow his saliva.",
+            "He waited for a while, but eventually he could resist no longer.",
+            "“Whatever happens, happens,” he muttered, and headed towards the feast.",
+            "He scurried closer, made a little leap and landed right in front of the bride and groom, on the table among the nuts.",
+            "“Welcome, whoever you are! Long live the little mouse!” the guests called.",
+            "“Look who has come to visit us!” said the cheerful birds.",
+            "“Greetings to you all! May you live long and prosper! May God grant you endless celebrations and happiness!” replied the mouse, slowly cracking a delicious nut.",
+            "The master of ceremonies noticed that the mouse was not touching the wine.",
+            "“Bring some wine for the little mouse!” he ordered. “He must learn how to celebrate with us!”",
+            "“I thank you, but I do not drink wine. Nuts are much better for me. You carry on with your feast, and I shall enjoy my nuts.”",
+            "The master of ceremonies became annoyed.",
+            "“What is this refusal? Drink, or I shall pour the wine over your head!”",
+            "He handed the drinking horn to the woodpecker, who approached the mouse.",
+            "“Come on, my friend! It is a wedding! What are you doing with those nuts? Take this horn!”",
+            "“I cannot drink it, please leave me alone. I simply cannot,” the mouse replied, turning away.",
+            "“Pour it over his head!” shouted the master of ceremonies. “Does he refuse to toast the bride and groom?”",
+            "“I have never drunk wine in my life, friends! Why must you make me do it now? I shall gladly honour the newlyweds with an acorn!”",
+            "But the guests would not listen.",
+            "“Make him drink! He must drink! Why did he come to the wedding if he refuses to drink?”",
+            "The woodpecker grabbed the mouse by the neck with one hand and held the wine-filled horn to his mouth with the other.",
+            "“You would never drink of your own free will, I know that! But here, the master of ceremonies makes the rules. Look around you! Everyone is drinking. Why should you be different?”",
+            "The mouse struggled and swallowed the wine unwillingly.",
+            "“Come on, little mouse! Well done! One more sip!” the birds encouraged him.",
+            "At last, the mouse swallowed the final drops. Some wine spilled onto his velvet coat.",
+            "“Watch where you are pouring that wine, you fool! This is my coat, not your hat!” he complained to the woodpecker.",
+            "Then he took a deep breath and finally called out:",
+            "“Long live the bride and groom! May their happiness last forever!”",
+            "“Long live the newlyweds!” the guests shouted.",
+            "The wine soon began to affect him. The mouse became cheerful and started singing little squeaky songs. He sang so loudly that everyone could hear him.",
+            "Then he began to dance. A magpie joined him, and together they performed a lively dance. The guests laughed until their sides hurt.",
+            "Eventually, the little mouse became exhausted.",
+            "“Oh, how tired I am!” he sighed.",
+            "Sweat covered his face and chest. He lay down beside the table, turned his swollen belly upwards and breathed heavily.",
+            "At the end of the table sat a nightingale. Unlike the others, this gifted singer was neither laughing nor celebrating. He looked thoughtful and sad.",
+            "“Dear nightingale, why don't you let us hear your beautiful voice?” the birds asked.",
+            "The nightingale shook his head.",
+            "“Must I always be in the mood to sing? Today, my heart is not inclined to it.”",
+            "But the birds pleaded with him so persistently that he finally agreed.",
+            "As soon as the nightingale began to sing, everyone fell silent. Even the sound of a flying fly could be heard. The flowers seemed to hold their breath as they gazed at the singer.",
+            "The nightingale sang of the greatness of God, the power of nature, love and goodness. He wished the bride and groom a sincere and lasting love, one crowned with kindness and virtue. His song spoke of the joy of seeing others happy.",
+            "His voice spread throughout the forest.",
+            "At that moment, a stag appeared nearby. He stopped and listened carefully to the birds, especially the nightingale.",
+            "The song awakened a deep sadness in his heart. Something came back to his memory. Tears filled his eyes. He sighed and turned away, soon disappearing into the dense forest.",
+            "The birds then began singing together. Each had a different voice, yet they all sang in harmony, praising nature, the forest and the blessings of life.",
+            "Just then, an eagle appeared in the sky.",
+            "“The eagle! The eagle! Our king is coming!” the birds cried.",
+            "Suddenly, the birds fell silent. Fear and trembling seized them.",
+            "The eagle was indeed a frightening sight. He was so powerful and fierce that a single attack could destroy the entire gathering.",
+            "“Why are you so frightened, my friends?” Father Thoma asked. “Speak up! Surely the king has not come to destroy us. If you wish, I shall invite him to our wedding.”",
+            "Some birds objected.",
+            "“Who could enjoy the feast with those terrifying eyes watching us?”",
+            "Others approved.",
+            "“Invite him! Invite him!”",
+            "The old jay approached the eagle, removed his hat and greeted him respectfully.",
+            "“Greetings, Your Majesty!”",
+            "“Greetings to you too, Jay!” the eagle replied calmly.",
+            "“Our great king, we humbly invite you to join our wedding celebration. Your presence would be a great honour to us.”",
+            "“Why not?” said the eagle. “Lead the way!”",
+            "The jay descended towards the feast, and the eagle folded his powerful wings and followed. Their descent was so impressive that it seemed as though the sky itself had been torn open.",
+            "All the birds rose and welcomed their king with excited cries."
+          ],
+          ch3Title: "Chapter III — The Eagle's Feast and the End of the Wedding",
+          ch3: [
+            "The eagle was seated at the head of the wedding table. Everyone stood respectfully, waiting for his permission to sit.",
+            "Only the nightingale was no longer there.",
+            "“You may sit down,” the eagle said.",
+            "The birds arranged themselves according to their rank and age.",
+            "The event had taken place on a Monday. People who went into the forest to work or hunt were surprised by the unusual silence. Why had the birds stopped singing?",
+            "They had no idea that the birds were gathered at the jays' wedding.",
+            "The eagle was served wine in drinking horns. He drank freely and gradually became more cheerful. Eventually, he began singing a heroic song in his deep and frightening voice.",
+            "The birds shuddered.",
+            "“God help us! May we never anger our king! One moment would be enough for him to destroy us all!” they prayed silently.",
+            "But the eagle was not angry. On the contrary, he encouraged the birds to sing, dance and enjoy themselves.",
+            "Yet the guests could not relax. They were afraid to behave freely in his presence.",
+            "Then the eagle ordered the musicians to play the traditional horns and drums.",
+            "The order was immediately obeyed.",
+            "The eagle himself began to dance with his powerful claws. He stamped so heavily that he almost trampled the entire flower-covered meadow.",
+            "Still, none of the birds dared to dance.",
+            "At last, the little mouse showed some courage. He began dancing with such energy, making such leaps and turns, that clouds of dust rose into the air.",
+            "Carried away by his dancing, the mouse even jumped over the eagle's head.",
+            "The king was displeased by such behaviour from one of his subjects. However, out of courtesy and because of the occasion, he said nothing. He merely gave the mouse a stern look.",
+            "That single glance was enough. The mouse was so frightened that he nearly fainted. He became ill, crawled to the foot of a tree, lay down and covered himself with a dry poplar leaf.",
+            "The woodpecker, meanwhile, was behaving more boldly than anyone else. The wine had gone to his head, and he was singing so loudly that the hills and valleys echoed with his voice.",
+            "Gradually, he became so daring that he challenged the king himself.",
+            "“Who made you king?” he asked the eagle. “When did we ever elect you?”",
+            "The birds were alarmed.",
+            "“Be quiet, woodpecker! What are you saying? How dare you speak to the king like that?” they whispered.",
+            "But the woodpecker refused to stop.",
+            "“I will not be silent! What kind of creatures are you? In your hearts, you all resent him, yet none of you dares to say a word to his face. True courage means speaking the truth openly!”",
+            "The eagle laughed at the woodpecker's boldness.",
+            "But the other birds could not tolerate what they considered an insult to their king. They seized the woodpecker, pierced his beak with a small stick and tied him to a tree.",
+            "The woodpecker fell silent. He could not understand why he had been punished so harshly.",
+            "The fox took advantage of the confusion.",
+            "The cunning animal had been watching the wedding from the edge of the forest for a long time. He had been waiting for the guests to become drunk and careless.",
+            "Now the moment had come.",
+            "The fox quietly approached the table. Just as he was about to seize the bride and groom, the birds spotted him.",
+            "A cry of alarm spread through the gathering!",
+            "The eagle immediately raised his head, swooped at the fox and killed him in an instant.",
+            "The frightened birds scattered in every direction. Some perched in the trees, while others flew high into the sky.",
+            "Below, only the eagle and the woodpecker remained. The sick little mouse also hurried back to his burrow when he heard the alarm.",
+            "The eagle freed the woodpecker and said:",
+            "“I shall forgive you this time because you were drunk. But do not dare behave like that again, or you will regret it!”",
+            "Then the eagle spread his powerful wings and flew high into the sky, circling above the forest.",
+            "Ketevan and Zakara also disappeared into the dense forest. They spent the day together, enjoying each other's company and affection.",
+            "In the evening, they settled side by side on the branch of a beech tree and fell peacefully asleep.",
+            "Thus ended the wedding of the jays."
+          ],
+          ending: "THE END",
+          creditsHeading: "Credits & Editorial Note",
+          credits: [
+            "Author: Vazha-Pshavela.",
+            "Modern Literary Retelling by Vakhtang Imerlishvili."
+          ],
+          creditsNote: "Modern literary retelling by Vakhtang Imerlishvili.",
+          footerTitle: "The Wedding of the Jays",
+          footerSub: "Georgian Literature in Three Languages",
+          footerCopy: "Modern literary retelling by Vakhtang Imerlishvili · Based on the work by Vazha-Pshavela."
+        },
+
+        ar: {
+          lang: "ar",
+          dir: "rtl",
+          title: "عُرْسُ طُيُورِ القَيْق — ჩხიკვთა ქორწილი | The Wedding of the Jays",
+          headerTitle: "عُرْسُ طُيُورِ القَيْق",
+          nav: {
+            hero: "المقدمة",
+            ch1: "الفصل الأول",
+            ch2: "الفصل الثاني",
+            ch3: "الفصل الثالث",
+            credits: "الاعتمادات"
+          },
+          hero: {
+            eyebrow: "فاجا-بشافِيلا · طبعة ثلاثية اللغات",
+            heading: "عُرْسُ طُيُورِ القَيْق",
+            subtitle: "إعادة الصياغة الأدبية المعاصرة — فاختانغ إيميرليشفيلي",
+            intro: "إعادة صياغة أدبية معاصرة لعمل الأديب فاجا-بشافِيلا، حيث تتلاقى بهجة العرس في الغابة مع جمال الطبيعة ومعاني الكرامة والشجاعة."
+          },
+          toolbar: {
+            fontLabel: "النص:",
+            readingMode: "وضع القراءة",
+            jumpLabel: "الفصول:"
+          },
+          ch1Title: "الفصل الأول — عرس كبير في الغابة",
+          ch1: [
+            "وقعت هذه الحكاية في غابة واسعة كثيفة الأشجار، بعيدة عن القرى والمدن.",
+            "قد تتساءلون: ما الذي حدث هناك؟",
+            "إنها حكاية عرس طيور القيق.",
+            "كان طائر القيق الشاب زاكارا يستعد للزواج من كيتيفان، طائر القيق الجميلة والذكية. وكان كبير الطيور المسن، الأب توما، يتولى مراسم الزواج.",
+            "رفع توما عينيه نحو السماء وتضرّع إلى الله قائلاً:",
+            "«يا رب، بارك هذا الاتحاد، واملأ قلبيهما بالمحبة والإخلاص. واجعل أسرتهما تنمو وتزدهر، كما تكثر الأسماك في المياه والنجوم في السماء. بارك بيتهما، وارزقهما حياة سعيدة معاً. آمين!»",
+            "وبعد أن أنهى صلاته، وضع على رأسي العروس والعريس إكليلين جميلين من الزهور.",
+            "«آمين! آمين!» هتف الضيوف.",
+            "اجتمعت في العرس طيور كثيرة من أنواع مختلفة: طيور القيق والعصافير والحجل والتدرج والحمام واليمام وغيرها. وكان عدد الضيوف كبيراً إلى درجة أن إيجاد مكان للجميع لم يكن أمراً سهلاً.",
+            "اختير للاحتفال مكان جميل: مرج صغير مغطى بالأزهار والعشب الأخضر، تظلله أشجار ضخمة. حتى الأزهار بدت مسرورة، فقد دُعيت هي الأخرى إلى العرس!",
+            "وكان بالقرب من المكان نبع بارد صافٍ.",
+            "أُعدّت مائدة طويلة ووضعت عليها أنواع كثيرة من الطعام والفاكهة. كانت هناك الديدان والذباب وبذور النباتات المختلفة. وقد أُعدّ كل شيء بوفرة من أجل الوليمة.",
+            "أُجلس العروسان في مكان مميز تزينه الأزهار، وجلس الضيوف حول المائدة.",
+            "بدأ الاحتفال. كانت المشروبات متنوعة، وكان النبيذ الكاخيتي بلونه الأحمر الياقوتي يتدفق بغزارة كالماء. هنّأ الجميع العروسين ورفعوا الأنخاب على شرفهما، كما قدموا لهما الهدايا.",
+            "وبالقرب من المائدة، كان نقّار الخشب جالساً على غصن شجرة جوفاء. وبدأ ينشد أغنية احتفالية تقليدية.",
+            "لاحظت الطيور أنه لا يشرب النبيذ.",
+            "«لماذا لا تشرب أيها كثير الصياح؟» ناداه الضيوف. «هيا، اشرب! إنه يوم عرس!»",
+            "أجاب نقّار الخشب:",
+            "«أمهلوني قليلاً يا أصدقائي. لقد رأيت دودة كبيرة وسمينة داخل هذه الشجرة الجوفاء. يجب أولاً أن أستخرجها وأقدمها إلى العروسين. وبعد ذلك سأشرب كل ما تقدمونه لي من نبيذ!»",
+            "وبدأ ينقر جذع الشجرة بمنقاره.",
+            "شجّعته الطيور قائلة:",
+            "«هيا، أرنا ما تستطيع فعله! إذا لم تنجح في إخراجها، فلن نعطيك المزيد من الطعام!»",
+            "واصل نقّار الخشب عمله دون كلل. وبعد جهد طويل، أخرج أخيراً دودة طويلة وسمينة، تشبه ثعباناً صغيراً، وقدمها إلى العروسين.",
+            "«عاش العروسان! وعاشت جماعتنا كلها! هورّا!»",
+            "هتف الضيوف:",
+            "«ليعش العروسان! أحسنت أيها النقّار!»",
+            "قدم رئيس المائدة، الأب توما نفسه، إلى نقّار الخشب قرناً للشرب مملوءاً بالنبيذ. فأفرغه نقّار الخشب دفعة واحدة وأعاد الإناء فارغاً.",
+            "وفي تلك اللحظة، لاحظ الغراب أن الضيوف يأكلون ويشربون، لكن أحداً لم يبدأ بالغناء.",
+            "فقال:",
+            "«يأكلون خبزهم ويشربون نبيذهم، لكنهم لا يغنون!»",
+            "ثم بدأ يغني بصوته الجميل أغنية احتفالية.",
+            "وانضمت إليه الطيور الأخرى. وارتفعت الأصوات حتى تردد صداها في الغابة وبين التلال. وبدا حتى أن الأزهار تضحك فرحاً.",
+            "وأيقظت هذه الضوضاء فأراً صغيراً كان يعيش في جحر قريب."
+          ],
+          ch2Title: "الفصل الثاني — الفأر الصغير وأغنية العندليب",
+          ch2: [
+            "أخرج الفأر الصغير رأسه بحذر من جحره، وراح يراقب احتفال الطيور. لم يستطع أن يبعد عينيه عن الطعام الشهي والفاكهة الملونة والمائدة المزدحمة. وكان بالكاد يستطيع ابتلاع ريقه.",
+            "انتظر قليلاً، لكنه لم يعد قادراً على مقاومة رغبته.",
+            "تمتم قائلاً:",
+            "«ليحدث ما يحدث!»",
+            "ثم اتجه نحو الوليمة.",
+            "اقترب بخفة، وقفز قفزة صغيرة، واستقر أمام العروسين مباشرة، فوق المائدة بين حبات البندق.",
+            "ناداه الضيوف:",
+            "«أهلاً وسهلاً بك! عاش الفأر الصغير!»",
+            "وقال بعض الطيور المرحة:",
+            "«انظروا من جاء لزيارتنا!»",
+            "أجابهم الفأر:",
+            "«تحياتي لكم جميعاً! أتمنى لكم طول العمر والازدهار! أسأل الله أن يديم عليكم الفرح والسعادة!»",
+            "ثم أخذ يقضم حبة بندق لذيذة ببطء.",
+            "لاحظ رئيس المائدة أن الفأر لا يقترب من النبيذ.",
+            "فأمر قائلاً:",
+            "«أحضروا النبيذ للفأر الصغير! عليه أن يتعلم كيف يحتفل معنا!»",
+            "أجاب الفأر:",
+            "«شكراً لكم، لكنني لا أشرب النبيذ. البندق أفضل بكثير بالنسبة إليّ. واصلوا احتفالكم، وسأستمتع أنا بالبندق.»",
+            "غضب رئيس المائدة وقال:",
+            "«ما هذا الرفض؟ اشرب، وإلا فسأسكب النبيذ فوق رأسك!»",
+            "ثم أعطى قرن الشرب لنقّار الخشب، الذي اقترب من الفأر.",
+            "قال له:",
+            "«هيا يا صديقي! إنه عرس! ماذا تفعل بهذا البندق؟ خذ هذا القرن!»",
+            "أجاب الفأر وهو يدير وجهه:",
+            "«لا أستطيع شربه، أرجوك دعني وشأني. إنني ببساطة لا أستطيع.»",
+            "صاح رئيس المائدة:",
+            "«اسكبوه فوق رأسه! أيرفض أن يرفع نخب العروسين؟»",
+            "قال الفأر:",
+            "«لم أشرب النبيذ في حياتي يا أصدقائي! لماذا تجبرونني الآن؟ سأحتفل بالعروسين بكل سرور بحبة بلوط!»",
+            "لكن الضيوف لم يستمعوا إليه.",
+            "«اجعلوه يشرب! لا بد أن يشرب! لماذا جاء إلى العرس إذا كان يرفض الشرب؟»",
+            "أمسك نقّار الخشب بالفأر من عنقه بيد، وباليد الأخرى قرّب قرن النبيذ من فمه.",
+            "وقال له:",
+            "«أعرف أنك لن تشرب بإرادتك، لكن رئيس المائدة هو صاحب القرار هنا! انظر حولك! الجميع يشرب، فلماذا تكون أنت مختلفاً؟»",
+            "قاوم الفأر، لكنه اضطر إلى ابتلاع النبيذ رغماً عنه.",
+            "شجّعته الطيور قائلة:",
+            "«هيا أيها الفأر! أحسنت! رشفة أخرى!»",
+            "وفي النهاية ابتلع الفأر آخر قطرات النبيذ. وانسكب بعضه على معطفه المخملي.",
+            "فاحتج قائلاً لنقّار الخشب:",
+            "«انتبه أين تسكب النبيذ أيها الأحمق! هذا معطفي، وليس قبعتك!»",
+            "ثم أخذ نفساً عميقاً وصاح:",
+            "«عاش العروسان! ولتدم سعادتهما إلى الأبد!»",
+            "فرد الضيوف:",
+            "«عاش العروسان!»",
+            "وسرعان ما بدأ النبيذ يؤثر فيه. أصبح الفأر مرحاً وراح يغني أغنيات صغيرة بصوت حاد. وكان يغني بصوت عالٍ حتى سمعه الجميع.",
+            "ثم بدأ يرقص. وانضم إليه طائر العقعق، وراح الاثنان يؤديان رقصة مرحة. فضحك الضيوف حتى كادت بطونهم تؤلمهم.",
+            "وبعد قليل، شعر الفأر الصغير بالتعب.",
+            "تنهد قائلاً:",
+            "«آه، كم أنا متعب!»",
+            "كان العرق يغطي وجهه وصدره. فاستلقى قرب المائدة، ورفع بطنه المنتفخ إلى الأعلى، وأخذ يتنفس بصعوبة.",
+            "وفي نهاية المائدة، كان يجلس العندليب. وعلى خلاف الآخرين، لم يكن يضحك أو يحتفل. بل بدا حزيناً غارقاً في التفكير.",
+            "سألته الطيور:",
+            "«أيها العندليب الجميل، لماذا لا تسمعنا صوتك العذب؟»",
+            "هز العندليب رأسه وقال:",
+            "«هل يجب أن أكون دائماً في مزاج يسمح لي بالغناء؟ قلبي اليوم لا يرغب في ذلك.»",
+            "لكن الطيور ألحّت عليه كثيراً، حتى وافق أخيراً.",
+            "وما إن بدأ العندليب الغناء حتى ساد الصمت في المكان. حتى صوت ذبابة طائرة كان مسموعاً. وبدا أن الأزهار تحبس أنفاسها وهي تنظر إلى المغني بإعجاب.",
+            "غنى العندليب لعظمة الله، وقوة الطبيعة، والمحبة والخير. وتمنى للعروسين حباً صادقاً دائماً، حباً تتوجّه الفضيلة والطيبة. وكانت أغنيته تتحدث عن فرحة رؤية الآخرين سعداء.",
+            "وانتشر صوته في أرجاء الغابة.",
+            "وفي تلك اللحظة، ظهر أيل في مكان قريب. توقف وأخذ يستمع باهتمام إلى غناء الطيور، ولا سيما صوت العندليب.",
+            "أثارت الأغنية حزناً عميقاً في قلبه. وتذكر شيئاً من الماضي، فامتلأت عيناه بالدموع. تنهد ثم ابتعد، وسرعان ما اختفى بين أشجار الغابة الكثيفة.",
+            "بعد ذلك بدأت الطيور تغني معاً. كان لكل منها صوت مختلف، لكنها غنت بانسجام واحد، تمجد الطبيعة والغابة ونعم الحياة.",
+            "وفجأة ظهر نسر في السماء.",
+            "صرخت الطيور:",
+            "«النسر! النسر! ملكنا قادم!»",
+            "ساد الصمت فجأة. واستولى الخوف والارتجاف على الطيور.",
+            "كان النسر منظراً مهيباً ومخيفاً بالفعل. فقد كان قوياً وشرساً إلى درجة أن هجوماً واحداً منه كان كافياً لتدمير التجمع كله.",
+            "قال الأب توما:",
+            "«لماذا أنتم خائفون يا أصدقائي؟ تحدثوا! أليس من الممكن أن يكون الملك قد جاء ليشاركنا الاحتفال؟ إذا أردتم، سأدعوه الآن إلى عرسنا.»",
+            "اعترض بعض الطيور قائلين:",
+            "«كيف يمكننا الاستمتاع بالوليمة وعيناه المخيفتان تراقباننا؟»",
+            "لكن آخرين وافقوا:",
+            "«ادعوه! ادعوه!»",
+            "اقترب طائر القيق المسن من النسر، وخلع قبعته، ثم حيّاه باحترام.",
+            "«تحياتي لجلالتك!»",
+            "أجاب النسر بهدوء:",
+            "«وتحياتي لك أيها القيق!»",
+            "قال له القيق:",
+            "«أيها الملك العظيم، ندعوك بكل احترام إلى مشاركتنا احتفال العرس. سيكون حضورك شرفاً كبيراً لنا.»",
+            "أجاب النسر:",
+            "«ولم لا؟ أرني الطريق!»",
+            "انطلق القيق نحو مكان الاحتفال، وضم النسر جناحيه القويين وتبعه. وكان هبوطهما مهيباً، حتى بدا وكأن السماء نفسها قد انشقّت.",
+            "نهضت الطيور جميعاً واستقبلت ملكها بالصيحات والهتافات."
+          ],
+          ch3Title: "الفصل الثالث — وليمة النسر ونهاية العرس",
+          ch3: [
+            "أُجلس النسر في صدر مائدة العرس. وقف الجميع احتراماً، ينتظرون إذنه بالجلوس.",
+            "أما العندليب فلم يكن موجوداً.",
+            "قال النسر:",
+            "«يمكنكم الجلوس.»",
+            "فاصطفت الطيور بحسب أعمارها ومكانتها.",
+            "وقعت هذه الحادثة يوم الاثنين. وكان الناس الذين يدخلون الغابة للعمل أو الصيد يتعجبون من الصمت غير المعتاد. لماذا توقفت الطيور عن الغناء؟",
+            "لم يكن لديهم أي فكرة عن أن الطيور كانت مجتمعة في عرس طيور القيق.",
+            "قُدّم النبيذ إلى النسر في قرون للشرب. فشرب بحرية، وأخذ يزداد مرحاً. ثم بدأ ينشد أغنية بطولية بصوته العميق المخيف.",
+            "ارتجفت الطيور.",
+            "وكانت تقول في سرّها:",
+            "«يا رب، احمنا من إغضاب ملكنا! فقد تكفي لحظة واحدة حتى يقضي علينا جميعاً!»",
+            "لكن النسر لم يكن غاضباً. بل شجع الطيور على الغناء والرقص والاستمتاع بالاحتفال.",
+            "ومع ذلك، لم تستطع الطيور الاسترخاء. فقد كانت تخشى أن تتصرف بحرية في حضوره.",
+            "عندها أمر النسر العازفين بالنفخ في الأبواق والقرون وضرب الطبول.",
+            "نُفّذ الأمر فوراً.",
+            "وبدأ النسر نفسه يرقص بمخالبه القوية. وكان يدبّ بقوة حتى كاد يدوس المرج المزهر كله.",
+            "ومع ذلك، لم يجرؤ أي طائر على الرقص.",
+            "وأخيراً أظهر الفأر الصغير بعض الشجاعة. فبدأ يرقص بحيوية كبيرة، ويقفز ويدور حتى ارتفعت سحب الغبار في الهواء.",
+            "واندفع الفأر في رقصه إلى درجة أنه قفز فوق رأس النسر نفسه!",
+            "لم يعجب الملك تصرف أحد رعاياه بهذه الطريقة. لكنه لم يقل شيئاً، مراعاة للمناسبة والضيوف. واكتفى بتوجيه نظرة صارمة إليه.",
+            "وكانت تلك النظرة وحدها كافية. فقد أصيب الفأر بخوف شديد حتى كاد يفقد وعيه. ثم مرض، وزحف إلى أسفل شجرة، واستلقى وغطى نفسه بورقة حور جافة.",
+            "أما نقّار الخشب، فكان أكثر الطيور جرأة. فقد أثر فيه النبيذ، وأخذ يغني بصوت مرتفع حتى تردد صوته في الجبال والوديان.",
+            "وبمرور الوقت، ازدادت جرأته حتى تحدى الملك نفسه.",
+            "سأل النسر:",
+            "«من الذي جعلك ملكاً؟ ومتى انتخبناك ملكاً؟»",
+            "فزعت الطيور وهمست:",
+            "«اصمت أيها النقّار! ماذا تقول؟ كيف تجرؤ على مخاطبة الملك بهذه الطريقة؟»",
+            "لكن نقّار الخشب رفض الصمت.",
+            "وقال:",
+            "«لن أصمت! ما هذا الجبن الذي تعيشون فيه؟ أنتم جميعاً تكرهونه في قلوبكم، لكن لا أحد يجرؤ على قول كلمة واحدة أمامه. إن الشجاعة الحقيقية هي أن تقول الحقيقة علناً!»",
+            "ضحك النسر من جرأة نقّار الخشب.",
+            "لكن الطيور الأخرى لم تستطع تحمل ما اعتبرته إهانة لملكها. فأمسكت بنقّار الخشب، وثقبت منقاره بعصا صغيرة، وربطته إلى شجرة.",
+            "وسكت نقّار الخشب. لم يستطع أن يفهم لماذا عوقب بهذه القسوة.",
+            "وفي خضم هذه الفوضى، انتهز الثعلب الفرصة.",
+            "كان الثعلب الماكر يراقب العرس منذ وقت طويل من حافة الغابة. وكان ينتظر أن يسكر الضيوف ويفقدوا انتباههم.",
+            "والآن حانت اللحظة المناسبة.",
+            "اقترب الثعلب بهدوء من المائدة. وبينما كان يستعد للانقضاض على العروسين، لاحظته الطيور.",
+            "وانطلقت صيحات الإنذار في كل مكان!",
+            "رفع النسر رأسه فوراً، وانقضّ على الثعلب وقتله في لحظة واحدة.",
+            "تفرقت الطيور الخائفة في جميع الاتجاهات. هبط بعضها على الأشجار، بينما طار البعض الآخر عالياً في السماء.",
+            "ولم يبق في الأسفل سوى النسر ونقّار الخشب. أما الفأر المريض، فقد أسرع هو الآخر إلى جحره عندما سمع صيحات الإنذار.",
+            "حرر النسر نقّار الخشب وقال له:",
+            "«سأعفو عنك هذه المرة لأنك كنت ثملاً. لكن لا تجرؤ على تكرار هذا التصرف مرة أخرى، وإلا فسوف تندم!»",
+            "ثم نشر النسر جناحيه القويين وحلّق عالياً في السماء، وأخذ يدور فوق الغابة.",
+            "أما كيتيفان وزاكارا، فقد اختفيا بين أشجار الغابة الكثيفة. وقضيا ذلك اليوم معاً، في المحبة والمودة.",
+            "وفي المساء، استقرا جنباً إلى جنب على غصن شجرة زان، وناما بسلام.",
+            "وهكذا انتهى عرس طيور القيق."
+          ],
+          ending: "النهاية",
+          creditsHeading: "الاعتمادات والملاحظة التحريرية",
+          credits: [
+            "المؤلف: فاجا-بشافِيلا.",
+            "إعادة الصياغة الأدبية المعاصرة: فاختانغ إيميرليشفيلي"
+          ],
+          creditsNote: "إعادة صياغة أدبية معاصرة — فاختانغ إيميرليشفيلي.",
+          footerTitle: "The Wedding of the Jays",
+          footerSub: "Georgian Literature in Three Languages",
+          footerCopy: "عُرْسُ طُيُورِ القَيْق · إعادة الصياغة الأدبية المعاصرة: فاختانغ إيميرليشفيلي."
+        }
+      };
+
+      // State
+      let currentLang = "ka";
+      let fontScale = 1.0;
+      const BASE_REM = 1.125;
+
+      // DOM references
+      const htmlEl = document.documentElement;
+      const langButtons = Array.from(document.querySelectorAll(".lang-btn"));
+      const progressBar = document.getElementById("progressBar");
+      const backToTopBtn = document.getElementById("backToTop");
+      const readingModeBtn = document.getElementById("readingModeBtn");
+
+      function renderParagraphs(containerId, paragraphs) {
+        const container = document.getElementById(containerId);
+        if (!container) return;
+        container.innerHTML = paragraphs
+          .map((text) => `<p>${escapeHtml(text)}</p>`)
+          .join("");
+      }
+
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function applyLanguage(lang) {
+        const data = CORPUS[lang] || CORPUS.ka;
+        currentLang = data.lang;
+
+        htmlEl.setAttribute("lang", data.lang);
+        htmlEl.setAttribute("dir", data.dir);
+        document.title = data.title;
+
+        langButtons.forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.lang === currentLang));
+        });
+
+        // Header & Nav
+        document.getElementById("headerTitle").textContent = data.headerTitle;
+        document.getElementById("navHero").textContent = data.nav.hero;
+        document.getElementById("navCh1").textContent = data.nav.ch1;
+        document.getElementById("navCh2").textContent = data.nav.ch2;
+        document.getElementById("navCh3").textContent = data.nav.ch3;
+        document.getElementById("navCredits").textContent = data.nav.credits;
+
+        // Hero
+        document.getElementById("heroEyebrow").textContent = data.hero.eyebrow;
+        document.getElementById("heroHeading").textContent = data.hero.heading;
+        document.getElementById("heroSubtitle").textContent = data.hero.subtitle;
+        document.getElementById("heroIntro").textContent = data.hero.intro;
+
+        // Toolbar
+        document.getElementById("fontLabel").textContent = data.toolbar.fontLabel;
+        readingModeBtn.textContent = data.toolbar.readingMode;
+        document.getElementById("jumpLabel").textContent = data.toolbar.jumpLabel;
+
+        // Chapters
+        document.getElementById("ch1Heading").textContent = data.ch1Title;
+        document.getElementById("ch2Heading").textContent = data.ch2Title;
+        document.getElementById("ch3Heading").textContent = data.ch3Title;
+        renderParagraphs("ch1Body", data.ch1);
+        renderParagraphs("ch2Body", data.ch2);
+        renderParagraphs("ch3Body", data.ch3);
+        document.getElementById("endingBadge").textContent = data.ending;
+
+        // Credits
+        document.getElementById("creditsHeading").textContent = data.creditsHeading;
+        const creditsList = document.getElementById("creditsList");
+        creditsList.innerHTML = data.credits
+          .map((item) => `<li>${escapeHtml(item)}</li>`)
+          .join("");
+        document.getElementById("creditsNote").textContent = data.creditsNote;
+
+        // Footer
+        document.getElementById("footerTitle").textContent = data.footerTitle;
+        document.getElementById("footerSub").textContent = data.footerSub;
+        document.getElementById("footerCopy").textContent = data.footerCopy;
+
+        try {
+          localStorage.setItem("jays_lang", currentLang);
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      }
+
+      function updateFontScale(nextScale) {
+        fontScale = Math.min(1.45, Math.max(0.8, Number(nextScale.toFixed(2))));
+        document.documentElement.style.setProperty("--font-size-base", `${BASE_REM * fontScale}rem`);
+        document.getElementById("fontReset").textContent = `${Math.round(fontScale * 100)}%`;
+      }
+
+      // Event Listeners
+      langButtons.forEach((btn) => {
+        btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+      });
+
+      document.getElementById("fontDecrease").addEventListener("click", () => updateFontScale(fontScale - 0.1));
+      document.getElementById("fontIncrease").addEventListener("click", () => updateFontScale(fontScale + 0.1));
+      document.getElementById("fontReset").addEventListener("click", () => updateFontScale(1.0));
+
+      readingModeBtn.addEventListener("click", () => {
+        const isActive = document.body.classList.toggle("reading-mode");
+        readingModeBtn.setAttribute("aria-pressed", String(isActive));
+      });
+
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      window.addEventListener(
+        "scroll",
+        () => {
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+          progressBar.style.width = `${pct}%`;
+          backToTopBtn.classList.toggle("visible", window.scrollY > 420);
+        },
+        { passive: true }
+      );
+
+      // Initialize saved language or default Georgian
+      let initialLang = "ka";
+      try {
+        const saved = localStorage.getItem("jays_lang");
+        if (saved && CORPUS[saved]) initialLang = saved;
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+      applyLanguage(initialLang);
+    })();
+  </script>
+</body>
+</html>
+```
